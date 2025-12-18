@@ -14,15 +14,3 @@
     "node": ">=18.0.0"
   }
 }
-```
-
-4. Click **"Commit changes"** → **"Commit changes"**
-
-### File 3: `.gitignore`
-
-1. Click **"Add file"** → **"Create new file"**
-2. Name it: `.gitignore`
-3. Paste this:
-```
-node_modules
-.env
